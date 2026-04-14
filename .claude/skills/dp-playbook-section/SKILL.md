@@ -1,7 +1,7 @@
 ---
 name: dp-playbook-section
 description: "Rédige ou réécrit une section complète pour un ebook DP Créateur existant. Produit du HTML prêt à insérer, respecte le design system, et valide la cohérence avec les sections voisines. Supporte ajout et réécriture. Triggers : section, ajouter section, réécrire, rewrite, add section, insert."
-user-invokable: true
+user-invocable: true
 argument-hint: "[sujet] [--target fichier.html] [--action add|rewrite] [--after section-id]"
 allowed-tools: Read Write Edit Bash Glob
 metadata:

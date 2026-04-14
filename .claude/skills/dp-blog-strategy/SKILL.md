@@ -1,7 +1,7 @@
 ---
 name: dp-blog-strategy
 description: "Génère une stratégie de contenu blog complète : liste d'articles priorisés, topic clusters, maillage interne planifié, calendrier éditorial SEO. Analyse le contexte business pour proposer les articles à plus fort impact. Triggers: stratégie blog, plan articles, content strategy, topic cluster, idées articles, calendrier éditorial, plan SEO."
-user-invokable: true
+user-invocable: true
 argument-hint: "[niche ou sujet] [nombre d'articles: 10|20|30]"
 allowed-tools: Read Write Bash Glob WebSearch WebFetch
 metadata:

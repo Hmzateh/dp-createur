@@ -1,7 +1,7 @@
 ---
 name: dp-export-pdf
 description: "Convertit tout fichier HTML en PDF professionnel prêt à vendre. Gère la pagination, les headers/footers, la couverture, la table des matières cliquable, et les liens actifs. Supporte les ebooks, guides, lead magnets, checklists et landing pages. Triggers: export, pdf, convertir, print, télécharger, ebook pdf, exporter."
-user-invokable: true
+user-invocable: true
 argument-hint: "[fichier.html] [format: a4|letter|ebook] [--cover] [--toc]"
 allowed-tools: Read Write Bash Glob
 metadata:

@@ -1,7 +1,7 @@
 ---
 name: dp-ad-angles-meta
 description: "Générateur complet d'angles publicitaires Meta Ads (Facebook + Instagram). Produit 12 angles différenciés avec copies A/B, hooks, textes primaires, headlines, descriptions, CTAs, suggestions d'audiences, et structure de campagne. Inclut les specs Meta, la direction créative, et les paramètres UTM. Triggers : meta ads, facebook ads, instagram ads, pub meta, publicité facebook, angles pub, ad copy."
-user-invokable: true
+user-invocable: true
 argument-hint: "[produit] [objectif: conversions|leads|traffic|awareness] [budget]"
 allowed-tools: Read Write Bash Glob
 metadata:

@@ -1,7 +1,7 @@
 ---
 name: dp-playbook-create
 description: "Guide interactif pour créer un ebook professionnel de A à Z. Pose des questions stratégiques par phases, construit le plan, rédige section par section, et livre un HTML standalone prêt pour export PDF. Supporte 6 formats : playbook, guide, lead-magnet, worksheet, checklist, toolkit. Triggers : ebook, playbook, guide, créer, create, nouveau produit, lead magnet."
-user-invokable: true
+user-invocable: true
 argument-hint: "[sujet] [type: playbook|guide|lead-magnet|worksheet|checklist|toolkit]"
 allowed-tools: Read Write Bash Glob
 metadata:

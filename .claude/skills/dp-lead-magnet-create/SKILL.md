@@ -1,7 +1,7 @@
 ---
 name: dp-lead-magnet-create
 description: "Crée des lead magnets professionnels (10-15 pages) pour capturer des emails : checklists, cheat sheets, mini-guides, templates packs, quiz results. Optimisé pour la conversion et lié au produit payant. Triggers: lead magnet, gratuit, freebie, capture email, opt-in, checklist gratuite, guide gratuit."
-user-invokable: true
+user-invocable: true
 argument-hint: "[sujet] [type: checklist|cheat-sheet|mini-guide|template-pack|quiz-result]"
 allowed-tools: Read Write Bash Glob
 metadata:

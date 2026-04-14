@@ -1,7 +1,7 @@
 ---
 name: dp-email-sequence
 description: "Create complete, ready-to-load email marketing sequences (welcome, launch, abandon, re-engagement, nurture, post-purchase) with subject lines, preview text, full body copy, CTAs, timing, and optional HTML templates with brand colors. Triggers: email, sequence, welcome email, launch sequence, abandon cart, nurture, drip campaign."
-user-invokable: true
+user-invocable: true
 argument-hint: "[type: welcome|launch|abandon|re-engagement|nurture|post-purchase] [product]"
 allowed-tools: Read Write Bash Glob
 metadata:

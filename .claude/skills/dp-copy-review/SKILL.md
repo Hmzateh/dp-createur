@@ -1,7 +1,7 @@
 ---
 name: dp-copy-review
 description: "Audit et optimisation de tout copy marketing : ads, emails, landing pages, posts sociaux, pages de vente. Score sur 6 dimensions, feedback ligne par ligne, version optimisée livrée. Vérifie la conformité légale, la cohérence de marque, et le ton DP Créateur. Triggers : copy, review, revoir, optimiser, relire, corriger, copywriting, ad review, email review."
-user-invokable: true
+user-invocable: true
 argument-hint: "[texte ou fichier] [--type ad|email|landing-page|social|sales-page|blog] [--lang fr|en]"
 allowed-tools: Read Edit Bash Glob
 metadata:

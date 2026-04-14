@@ -1,7 +1,7 @@
 ---
 name: dp-landing-page
 description: "Générateur de landing pages professionnelles, responsives, en HTML standalone avec bouton CTA vers Stripe, Gumroad, Calendly, ou toute URL. Collecte l'identité visuelle (couleurs, style), le contenu produit, les trust badges, la FAQ, et les données SEO. Utilise des CSS custom properties pour le branding. Triggers : landing page, page de vente, sales page, page produit, créer une page, squeeze page."
-user-invokable: true
+user-invocable: true
 argument-hint: "[produit] [url_destination]"
 allowed-tools: Read Write Bash Glob
 metadata:

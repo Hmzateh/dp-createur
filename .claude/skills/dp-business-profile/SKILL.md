@@ -1,7 +1,7 @@
 ---
 name: dp-business-profile
 description: "Crée ou met à jour le fichier business-profile.md — la configuration centrale lue par tous les skills DP Créateur. Pose des questions guidées sur l'identité, les produits, l'audience, la voix de marque, l'identité visuelle et le stack technique. Ce fichier élimine les questions répétitives dans les autres skills. Triggers: profil, business profile, configurer, setup, identité, marque, brand, couleurs, config."
-user-invokable: true
+user-invocable: true
 argument-hint: "[update] — sans argument = création guidée, avec 'update' = mise à jour partielle"
 allowed-tools: Read Write Bash Glob
 metadata:

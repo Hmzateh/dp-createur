@@ -1,7 +1,7 @@
 ---
 name: dp-blog-article
 description: "Rédige des articles de blog SEO complets avec optimisation on-page, maillage interne stratégique, E-E-A-T signals, CTAs naturels, schema JSON-LD, et AI search readiness. Intègre le maillage avec les articles existants. Peut publier directement sur WordPress. Triggers: blog, article, SEO, écrire article, rédaction blog, content marketing, post SEO, maillage."
-user-invokable: true
+user-invocable: true
 argument-hint: "[keyword] [type: standard|pilier|satellite] [format: html|markdown|wordpress]"
 allowed-tools: Read Write Bash Glob WebSearch WebFetch
 metadata:

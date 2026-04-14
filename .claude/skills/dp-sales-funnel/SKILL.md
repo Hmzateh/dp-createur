@@ -1,7 +1,7 @@
 ---
 name: dp-sales-funnel
 description: "Architecte de funnel de vente complet, du trafic à l'upsell. Définit chaque étape avec outils, KPIs, besoins en contenu, automations, et math de conversion. Intègre l'identité visuelle pour cohérence avec les landing pages. Adaptable à tout budget et stack technique. Triggers : funnel, tunnel de vente, sales funnel, stratégie de vente, parcours client, conversion, entonnoir."
-user-invokable: true
+user-invocable: true
 argument-hint: "[produit] [type: simple|ladder|webinar|challenge] [budget]"
 allowed-tools: Read Write Bash Glob
 metadata:

@@ -1,7 +1,7 @@
 ---
 name: dp-social-caption
 description: "Generate batches of ready-to-publish social media captions adapted per platform (Instagram, LinkedIn, Facebook, TikTok, X/Twitter). Includes hooks, CTAs, hashtags, visual direction with brand colors, and posting schedule. Triggers: social, caption, Instagram, LinkedIn, TikTok, Facebook, post, réseaux sociaux."
-user-invokable: true
+user-invocable: true
 argument-hint: "[platform: instagram|linkedin|facebook|tiktok|x] [topic] [batch-size]"
 allowed-tools: Read Write Bash Glob
 metadata:

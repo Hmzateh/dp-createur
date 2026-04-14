@@ -1,7 +1,7 @@
 ---
 name: dp-blog-publish
 description: "Publie des articles sur WordPress via l'API REST. Gère l'authentification par mot de passe d'application, la mise en brouillon, les catégories, les tags, les images à la une, et les meta SEO (Yoast/RankMath). Peut publier un article existant ou un batch d'articles. Triggers: publier, wordpress, publish, wp, mise en ligne blog, poster article."
-user-invokable: true
+user-invocable: true
 argument-hint: "[fichier article] [url-wordpress]"
 allowed-tools: Read Write Bash Glob
 metadata:

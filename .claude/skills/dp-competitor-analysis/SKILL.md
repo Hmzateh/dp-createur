@@ -1,7 +1,7 @@
 ---
 name: dp-competitor-analysis
 description: "Analyse complète d'un concurrent : produit, positionnement, pricing, marketing et funnel. Compare avec votre propre offre et produit un rapport actionnable avec matrice de scoring, opportunités de différenciation, et contre-angles marketing. Triggers : concurrent, competitor, analyse concurrentielle, competitive analysis, benchmark, compare."
-user-invokable: true
+user-invocable: true
 argument-hint: "[URL ou nom du concurrent] [focus: product|pricing|marketing|all]"
 allowed-tools: Read Write Bash Glob WebFetch WebSearch
 metadata:

@@ -1,7 +1,7 @@
 ---
 name: dp-playbook-sync
 description: "Synchronise un ebook DP Créateur entre FR et EN. Détecte les écarts structurels et de contenu, traduit les sections manquantes ou modifiées, et met à jour le fichier cible en préservant le design et le ton. FR est toujours la source de vérité. Triggers : sync, synchroniser, traduire, translate, fr-en, en-fr, mise à jour traduction."
-user-invokable: true
+user-invocable: true
 argument-hint: "[--source fichier-fr.html] [--target fichier-en.html] [--section section-id]"
 allowed-tools: Read Bash Edit Write Glob
 metadata:

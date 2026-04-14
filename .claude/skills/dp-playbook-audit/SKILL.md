@@ -1,7 +1,7 @@
 ---
 name: dp-playbook-audit
 description: "Audit qualité complet pour ebooks et playbooks HTML : structure, contenu, cohérence FR/EN, conformité design system, et standards professionnels. Génère un rapport détaillé avec score 0-100 et plan d'action priorisé. Triggers : audit, vérifier, qualité, check, review playbook, contrôle qualité."
-user-invokable: true
+user-invocable: true
 argument-hint: "[fichier.html] [--compare fichier-ref.html] [--section section-id]"
 allowed-tools: Read Bash Glob
 metadata:

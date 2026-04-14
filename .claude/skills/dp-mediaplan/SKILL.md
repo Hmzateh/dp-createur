@@ -1,7 +1,7 @@
 ---
 name: dp-mediaplan
 description: "Génère un calendrier de contenu social media complet (1-8 semaines) avec briefs détaillés par post, direction visuelle, et stratégie de funnel TOFU/MOFU/BOFU. Produit un fichier HTML standalone avec design dark-theme. Supporte Instagram, LinkedIn, Facebook, TikTok. Triggers : media plan, calendrier contenu, content calendar, social media, planning, publication, réseaux sociaux."
-user-invokable: true
+user-invocable: true
 argument-hint: "[plateforme(s)] [durée: 2w|4w|8w] [objectif: awareness|leads|launch|evergreen]"
 allowed-tools: Read Write Bash Glob
 metadata:

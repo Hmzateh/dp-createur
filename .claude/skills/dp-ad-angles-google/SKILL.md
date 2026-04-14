@@ -1,7 +1,7 @@
 ---
 name: dp-ad-angles-google
 description: "Générateur complet de campagnes Google Ads (Search, YouTube, Display). Produit des groupes de mots-clés, des Responsive Search Ads, des scripts YouTube, des créatifs Display, et des recommandations de bidding. Inclut les specs Google, les paramètres UTM, et la structure de campagne. Triggers : google ads, search ads, youtube ads, display ads, pub google, adwords, ppc, sem."
-user-invokable: true
+user-invocable: true
 argument-hint: "[produit] [type: search|youtube|display|all] [budget]"
 allowed-tools: Read Write Bash Glob
 metadata:
