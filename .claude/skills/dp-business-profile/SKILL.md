@@ -367,7 +367,7 @@ Quand l'utilisateur lance `/dp-business-profile check` :
 | QG-06 | Couleurs au format hex valide (#XXXXXX) | High |
 | QG-07 | Pas de placeholder dans le fichier final | Critical |
 | QG-08 | Validation explicite avant écriture | Critical |
-| QG-09 | Le fichier est à la racine du projet (pas dans skills/) | Critical |
+| QG-09 | Le fichier est à la racine du projet (pas dans .claude/skills/) | Critical |
 | QG-10 | Le fichier inclut la date de dernière mise à jour | Medium |
 
 ---

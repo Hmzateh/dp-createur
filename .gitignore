@@ -3,8 +3,9 @@
 .AppleDouble
 .LSOverride
 
-# Claude Code
-.claude/
+# Claude Code — ignorer tout sauf les skills (versionnes)
+.claude/*
+!.claude/skills/
 
 # Generated outputs (user-specific)
 business-profile.md

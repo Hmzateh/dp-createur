@@ -4,8 +4,8 @@
 
 Creez un ebook de 60+ pages, une landing page, des campagnes publicitaires, une strategie de contenu blog, des sequences email et un plan media — le tout guide par des questions intelligentes et adapte a votre marque.
 
-[![Skills](https://img.shields.io/badge/skills-19-059669)](skills/)
-[![References](https://img.shields.io/badge/references-28-10b981)](skills/)
+[![Skills](https://img.shields.io/badge/skills-19-059669)](.claude/skills/)
+[![References](https://img.shields.io/badge/references-28-10b981)](.claude/skills/)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-blueviolet)](https://claude.ai/code)
 
@@ -57,7 +57,7 @@ git clone https://github.com/kabde/dp-createur.git
 cd dp-createur
 ```
 
-Claude Code detecte automatiquement les skills dans le dossier `skills/`.
+Claude Code detecte automatiquement les skills dans le dossier `.claude/skills/` au lancement dans le projet.
 
 > Pour le guide d'installation detaille, consultez [INSTALL.md](INSTALL.md).
 
@@ -163,29 +163,30 @@ dp-createur/
 ├── CLAUDE.md                    Instructions pour Claude Code
 ├── business-profile.md          Votre profil (genere par dp-business-profile)
 │
-└── skills/
-    ├── dp-business-profile/
-    │   ├── SKILL.md             Definition du skill
-    │   └── references/          Exemples et templates
-    │       └── profile-example.md
-    │
-    ├── dp-playbook-create/
-    │   ├── SKILL.md
-    │   └── references/
-    │       ├── design-system.md
-    │       ├── voice-guide.md
-    │       ├── quality-gates.md
-    │       ├── scoring-system.md
-    │       ├── product-types.md
-    │       ├── error-handling.md
-    │       └── example-section.md
-    │
-    ├── dp-landing-page/
-    │   ├── SKILL.md
-    │   └── references/
-    │       └── copy-templates.md
-    │
-    └── ... (19 skills au total)
+└── .claude/
+    └── skills/                  Detecte automatiquement par Claude Code
+        ├── dp-business-profile/
+        │   ├── SKILL.md         Definition du skill
+        │   └── references/      Exemples et templates
+        │       └── profile-example.md
+        │
+        ├── dp-playbook-create/
+        │   ├── SKILL.md
+        │   └── references/
+        │       ├── design-system.md
+        │       ├── voice-guide.md
+        │       ├── quality-gates.md
+        │       ├── scoring-system.md
+        │       ├── product-types.md
+        │       ├── error-handling.md
+        │       └── example-section.md
+        │
+        ├── dp-landing-page/
+        │   ├── SKILL.md
+        │   └── references/
+        │       └── copy-templates.md
+        │
+        └── ... (19 skills au total)
 ```
 
 ---
@@ -196,14 +197,14 @@ Tous les exemples utilisent un produit fictif : **FitPro Academy** — "Le Playb
 
 | Output | Skill | Exemple |
 |--------|-------|---------|
-| Section ebook (2000 mots) | dp-playbook-create | [example-section.md](skills/dp-playbook-create/references/example-section.md) |
-| Copy landing page (3 prix) | dp-landing-page | [copy-templates.md](skills/dp-landing-page/references/copy-templates.md) |
-| 7 emails de lancement | dp-email-sequence | [launch-sequence-templates.md](skills/dp-email-sequence/references/launch-sequence-templates.md) |
-| 3 angles Meta Ads | dp-ad-angles-meta | [ad-copy-examples.md](skills/dp-ad-angles-meta/references/ad-copy-examples.md) |
-| 2 RSA Google Ads | dp-ad-angles-google | [rsa-examples.md](skills/dp-ad-angles-google/references/rsa-examples.md) |
-| Strategie 20 articles | dp-blog-strategy | [strategy-example.md](skills/dp-blog-strategy/references/strategy-example.md) |
-| 7 briefs Instagram | dp-mediaplan | [post-briefs-example.md](skills/dp-mediaplan/references/post-briefs-example.md) |
-| Funnel complet avec math | dp-sales-funnel | [funnel-example.md](skills/dp-sales-funnel/references/funnel-example.md) |
+| Section ebook (2000 mots) | dp-playbook-create | [example-section.md](.claude/skills/dp-playbook-create/references/example-section.md) |
+| Copy landing page (3 prix) | dp-landing-page | [copy-templates.md](.claude/skills/dp-landing-page/references/copy-templates.md) |
+| 7 emails de lancement | dp-email-sequence | [launch-sequence-templates.md](.claude/skills/dp-email-sequence/references/launch-sequence-templates.md) |
+| 3 angles Meta Ads | dp-ad-angles-meta | [ad-copy-examples.md](.claude/skills/dp-ad-angles-meta/references/ad-copy-examples.md) |
+| 2 RSA Google Ads | dp-ad-angles-google | [rsa-examples.md](.claude/skills/dp-ad-angles-google/references/rsa-examples.md) |
+| Strategie 20 articles | dp-blog-strategy | [strategy-example.md](.claude/skills/dp-blog-strategy/references/strategy-example.md) |
+| 7 briefs Instagram | dp-mediaplan | [post-briefs-example.md](.claude/skills/dp-mediaplan/references/post-briefs-example.md) |
+| Funnel complet avec math | dp-sales-funnel | [funnel-example.md](.claude/skills/dp-sales-funnel/references/funnel-example.md) |
 
 ---
 
