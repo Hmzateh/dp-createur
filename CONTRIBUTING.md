@@ -34,7 +34,7 @@ Ouvrez une issue avec le tag `enhancement` et decrivez :
 Chaque skill suit cette structure :
 
 ```
-skills/dp-[nom]/
+.claude/skills/dp-[nom]/
 ├── SKILL.md              — Definition du skill (obligatoire)
 └── references/           — Fichiers de reference (optionnel)
     ├── example.md

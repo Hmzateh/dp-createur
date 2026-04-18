@@ -7,9 +7,9 @@ DP Createur est une suite de 19 skills Claude Code pour creer et lancer des prod
 ## Structure
 
 ```
-skills/dp-[nom]/SKILL.md          — Definition du skill
-skills/dp-[nom]/references/*.md   — Fichiers de reference (charges on-demand)
-business-profile.md               — Profil business (genere par dp-business-profile)
+.claude/skills/dp-[nom]/SKILL.md          — Definition du skill (detecte auto par Claude Code)
+.claude/skills/dp-[nom]/references/*.md   — Fichiers de reference (charges on-demand)
+business-profile.md                       — Profil business (genere par dp-business-profile)
 ```
 
 ## Conventions

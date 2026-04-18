@@ -81,7 +81,7 @@ Si le skill se lance et pose des questions, l'installation est reussie.
 
 2. Verifier que les skills existent :
    ```bash
-   ls skills/dp-*/SKILL.md
+   ls .claude/skills/dp-*/SKILL.md
    # Doit lister 19 fichiers
    ```
 
